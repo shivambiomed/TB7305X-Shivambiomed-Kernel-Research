@@ -1,0 +1,28 @@
+# Build outputs
+out/
+*.o
+*.ko
+*.cmd
+*.mod.c
+*.order
+*.symvers
+Image
+Image.gz
+Image.gz-dtb
+
+# Private keys & certificates
+*.pem
+*.key
+*.der
+
+# Images & screenshots
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Local signing/repack artifacts
+repack/
+release_out/
+*.img
+!SHA256SUMS.txt

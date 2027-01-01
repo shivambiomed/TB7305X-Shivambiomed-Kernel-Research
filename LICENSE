@@ -1,0 +1,31 @@
+LICENSING BOUNDARY NOTICE — TB7305X-Shivambiomed-Kernel-Research
+================================================================
+
+1. Linux Kernel Source Code (GPLv2)
+   All Linux kernel source code, architecture headers, drivers (including
+   modifications to Linux kernel and MediaTek kernel driver files such as
+   drivers/misc/mediatek/cmdq/v3/, drivers/misc/mediatek/imgsensor/,
+   drivers/misc/mediatek/base/power/, kernel/module.c, and
+   security/selinux/hooks.c) are licensed under the GNU General Public License
+   version 2 (GPLv2). See the COPYING file in the repository root for the full
+   GPLv2 license text.
+
+   KernelSU source files included under KernelSU/ remain subject to their
+   respective upstream licenses (see KernelSU/LICENSE).
+
+2. Research Documentation, Custom Tooling & Branding (All Rights Reserved)
+   Copyright (c) 2026-2027 Shivambiomed (Shivam Singh Bhardwaj / Shivam Kumar).
+   All rights reserved.
+
+   Except where superseded by GPLv2 for kernel source code, the following
+   original materials are strictly All Rights Reserved:
+     - RESEARCH.md and technical analysis/diagnosis write-ups
+     - README.md, documentation structure, and release notes
+     - Custom build and AVB v1 signing helper scripts (scripts_tb7305x/*)
+     - Standalone hardware inspection utilities (efuse_read.c)
+     - "Shivambiomed" name, branding, and build identity
+
+   Unauthorized re-uploading, mirroring without explicit credit, repackaging,
+   or claiming this research, documentation, scripts, or prebuilt binaries as
+   one's own ("kanging") on GitHub, XDA, Telegram, or any other platform is
+   strictly prohibited and subject to DMCA takedown requests.

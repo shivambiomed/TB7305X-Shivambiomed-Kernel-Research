@@ -1,0 +1,19 @@
+Copyright (c) 2026-2027 Shivambiomed (Shivam Singh Bhardwaj / Shivam Kumar)
+Official Repository: https://github.com/shivambiomed/TB7305X-Shivambiomed-Kernel-Research
+
+ATTRIBUTION & ANTI-KANGING NOTICE
+---------------------------------
+This repository contains:
+1. Linux 4.4.146+ kernel source for Lenovo Tab M7 (TB-7305X / MT8765), governed
+   by GPLv2 (see COPYING).
+2. Original technical research (RESEARCH.md), build/signing automation
+   (scripts_tb7305x/), and project branding — All Rights Reserved by
+   Shivambiomed (Shivam Singh Bhardwaj / Shivam Kumar).
+
+If you build upon, fork, or cite any part of this work:
+- Provide clear attribution and a direct link back to:
+  https://github.com/shivambiomed/TB7305X-Shivambiomed-Kernel-Research
+- Preserve GPLv2 source availability for any derivative kernel binaries.
+- Do NOT re-upload prebuilt releases, mirror docs/scripts without credit, or
+  misrepresent this work as your own on GitHub, XDA, Telegram, or elsewhere.
+  Violations may be subject to formal takedown (DMCA) action.
